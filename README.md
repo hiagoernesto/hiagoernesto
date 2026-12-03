@@ -1,44 +1,61 @@
+<h1 align="center">Olá, eu sou o Hiago 👋</h1>
 
-Me chamo Hiago. Ingressei no universo da tecnologia por meio da informática, focando meus estudos em desenvolvimento web e programação. Adoro assistir conteudos no YouTube, séries/filmes e jogar. A tecnologia é minha paixão, pois vejo nela uma ferramenta essencial de transformação.
-
+<p align="center">
+  <b>Front-End Developer em formação</b> 💻<br>
+  Transformando ideias em interfaces com HTML, CSS e JavaScript
+</p>
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+## 🚀 Sobre mim
 
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Bootstrap"
-    title="Bootstrap" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
-/>
+Ingressei no universo da tecnologia por meio da informática e hoje foco meus estudos em **desenvolvimento web e programação**. Acredito que a tecnologia é uma ferramenta essencial de transformação.
 
+- 📍 Moro no Maranhão, Brasil
+- 🌱 Estou aprendendo: **Git, GitHub, JavaScript avançado e React**
+- 🎯 Objetivo: conquistar minha primeira oportunidade como desenvolvedor front-end
+- 🎮 Nas horas livres: YouTube, séries, filmes e jogos
 
+---
 
+## 🛠️ Linguagens e Tecnologias
 
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
+</p>
+
+---
+
+## 📂 Projetos em destaque
+
+| Projeto | Descrição |
+|---|---|
+| [🏨 Pousada Alencar](https://github.com/hiagoernesto/pousadaalencar) | Site para pousada feito com HTML e CSS |
+| [🕒 Relógio Digital](https://github.com/hiagoernesto/relogio-digital) | Relógio digital estilizado com CSS |
+| [🌎 Linha do Tempo Geológica](https://github.com/hiagoernesto/linha_do_tempo_geologica) | Site criado para apresentação de trabalho |
+| [🎬 The Animation Database](https://github.com/hiagoernesto/The-Animation-Database) | Projeto desenvolvido no curso Imersão Dev com Google Gemini (Alura) |
+
+---
+
+## 📫 Contato
+
+<p>
+  <a href="https://www.linkedin.com/in/hiagoernesto" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:hiagoernesto10@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+  </a>
+</p>
+
+---
+
+<p align="center">
+  ⭐ Obrigado por visitar meu perfil!
+</p>
