@@ -13,7 +13,6 @@ Ingressei no universo da tecnologia por meio da informática e hoje foco meus es
 
 - 📍 Moro no Maranhão, Brasil
 - 🌱 Estou aprendendo: **Git, GitHub, JavaScript avançado e React**
-- 🎯 Objetivo: conquistar minha primeira oportunidade como desenvolvedor front-end
 - 🎮 Nas horas livres: YouTube, séries, filmes e jogos
 
 ---
@@ -48,22 +47,11 @@ Ingressei no universo da tecnologia por meio da informática e hoje foco meus es
 
 ---
 
-## 📂 Projetos em destaque
-
-| Projeto | Descrição |
-|---|---|
-| [🏨 Pousada Alencar](https://github.com/hiagoernesto/pousadaalencar) | Site para pousada feito com HTML, CSS e JavaScript |
-| [🕒 Relógio Digital](https://github.com/hiagoernesto/relogio-digital) | Relógio digital estilizado com CSS |
-| [🌎 Linha do Tempo Geológica](https://github.com/hiagoernesto/linha_do_tempo_geologica) | Site criado para apresentação de trabalho |
-| [🎬 The Animation Database](https://github.com/hiagoernesto/The-Animation-Database) | Projeto desenvolvido no curso Imersão Dev com Google Gemini (Alura) |
-
----
-
 ## 📫 Contato
 
 <p>
-  <a href="https://www.linkedin.com/in/hiagoernesto" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  <a href="https://wa.me/5598985126274?text=Ol%C3%A1%20Hiago!%20Vi%20seu%20GitHub%20e%20quero%20um%20site%20para%20minha%20empresa.">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
   </a>
   <a href="mailto:hiagoernesto10@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
