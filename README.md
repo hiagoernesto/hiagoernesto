@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Front-End Developer em formação</b> 💻<br>
-  Transformando ideias em interfaces com HTML, CSS e JavaScript
+  Transformando ideias em interfaces
 </p>
 
 ---
