@@ -36,7 +36,7 @@ Ingressei no universo da tecnologia por meio da informática e hoje foco meus es
 
 | Projeto | Descrição |
 |---|---|
-| [🏨 Pousada Alencar](https://github.com/hiagoernesto/pousadaalencar) | Site para pousada feito com HTML e CSS |
+| [🏨 Pousada Alencar](https://github.com/hiagoernesto/pousadaalencar) | Site para pousada feito com HTML, CSS e JavaScript |
 | [🕒 Relógio Digital](https://github.com/hiagoernesto/relogio-digital) | Relógio digital estilizado com CSS |
 | [🌎 Linha do Tempo Geológica](https://github.com/hiagoernesto/linha_do_tempo_geologica) | Site criado para apresentação de trabalho |
 | [🎬 The Animation Database](https://github.com/hiagoernesto/The-Animation-Database) | Projeto desenvolvido no curso Imersão Dev com Google Gemini (Alura) |
